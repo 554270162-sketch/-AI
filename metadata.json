@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 小东子 AI Studio",
+  "description": "A unified platform for Text-to-Image, Image-to-Image, and Image-to-Video generation using advanced AI models like Gemini, Imagen, and Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
