@@ -1,0 +1,21 @@
+{
+  "name": "小东子 AI Studio",
+  "short_name": "小东子AI",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f0f12",
+  "theme_color": "#4f46e5",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/12222/12222588.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/12222/12222588.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
